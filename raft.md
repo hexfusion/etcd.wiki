@@ -2,7 +2,7 @@ Websites:
 
 * [https://raft.github.io/](https://raft.github.io/) : raft homepage
 
-* [http://thesecretlivesofdata.com/raft/](http://thesecretlivesofdata.com/raft/) : excelent visual of raft
+* [http://thesecretlivesofdata.com/raft/](http://thesecretlivesofdata.com/raft/) : excellent visual of raft
 
 Blogs:
 
