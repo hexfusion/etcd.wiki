@@ -1,6 +1,6 @@
 etcd server flags:
 
---grpc-keepalive-min-time
+--grpc-keepalive-min-time '5s' : Minimum duration interval that a client should wait before pinging server.
 
 * https://github.com/grpc/grpc-go/blob/master/keepalive/keepalive.go#L60
 
