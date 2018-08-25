@@ -15,10 +15,12 @@ type EnforcementPolicy struct {
 }
 ```
 
---grpc-keepalive-interval '2h': Frequency duration of server-to-client ping to check if a connection is alive (0 to disable).
+--grpc-keepalive-interval '2h': Frequency duration of server-to-client ping to check if a connection is alive (0 to disable).  After a duration of this time if the server doesn't see any activity it pings the client to see if the transport is still alive
 
 
---grpc-keepalive-timeout
+--grpc-keepalive-timeout '20s': After having pinged for keepalive check, the server waits for a duration of Timeout and if no activity is seen even after that // the connection is closed.
+
+* **note interval and timeout must be greater than 0 or it is disabled.** 
 
 https://github.com/grpc/grpc-go/blob/e00d24941bcee35dd163f4377d5371349f14baaf/keepalive/keepalive.go#L41-L56
 
