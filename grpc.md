@@ -42,3 +42,9 @@ type ServerParameters struct {
 	Timeout time.Duration // The current default value is 20 seconds.
 }
 ```
+
+```
+3961	242.504673081	192.168.8.49	192.168.8.201	HTTP2	114	PING[0], GOAWAY[0]
+P{¯çIRTÒLEd½@@ê¶À¨1À¨É	KÂ~Ê)^ã¼{
+rãX'ò	ªtoo_many_pings
+```
